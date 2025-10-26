@@ -1,0 +1,138 @@
+:root {
+    --Blue-500: hsl(215, 51%, 70%);
+    /* Primary: Blue 500 */
+    --Cyan-400: hsl(178, 100%, 50%);
+    /* Primary: Cyan 400 */
+    --Blue-950: hsl(217, 54%, 11%);
+    /* Neutral: main BG */
+    --Blue-900: hsl(216, 50%, 16%);
+    /* Neutral: card BG */
+    --Blue-800: hsl(215, 32%, 27%);
+    /* Neutral: line */
+    --White: hsl(0, 0%, 100%);
+    /* Neutral: White */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--Blue-950);
+    font-family: 'Outfit', Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    color: var(--White);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 15px;
+}
+
+.card {
+    background-color: var(--Blue-900);
+    padding: 24px;
+    border-radius: 15px;
+    max-width: 350px;
+    width: 100%;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Title Styling */
+.card h1 {
+    color: var(--White);
+    font-weight: 600;
+    font-size: 22px;
+    margin-top: 24px;
+    margin-bottom: 16px;
+    display: block;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.card h1:hover {
+    color: var(--Cyan-400);
+}
+
+/* Description Styling */
+.card .description {
+    color: var(--Blue-500);
+    font-weight: 300;
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+/* Price and Time Info Section */
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--Blue-800);
+}
+
+.info h4 {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+}
+
+.info h4:first-child {
+    color: var(--Cyan-400);
+    font-weight: 600;
+}
+
+.info h4:nth-child(2) {
+    color: var(--Blue-500);
+    font-weight: 400;
+}
+
+.info img {
+    width: 11px;
+    height: auto;
+}
+
+/* Creator Section */
+.creator {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.creator-avatar {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--Blue-800);
+    border-radius: 50%;
+}
+
+.creation-text {
+    margin: 0;
+    color: var(--Blue-500);
+    font-weight: 300;
+}
+
+.creator-name {
+    color: var(--White);
+    font-weight: 400;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.creator-name:hover {
+    color: var(--Cyan-400);
+}
